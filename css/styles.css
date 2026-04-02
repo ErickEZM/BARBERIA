@@ -1,0 +1,143 @@
+:root {
+    --negro: #0A0F1A;
+    --azul: #2563C8;
+    --azulClaro: #4A8FE7;
+    --blanco: #ffffff;
+    --gris: #afafaf;
+
+}
+
+body {
+    font-family: "Spectral", serif;
+}
+
+.contenedor {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: var(--negro);
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    align-items: center;
+    padding-bottom: 4rem;
+}
+
+.header__titulo {
+    color: var(--azulClaro);
+    font-size: 2rem;
+    margin: 0;
+
+}
+
+.header__titulo span {
+    color: var(--blanco);
+}
+
+.header__navegacion {
+    display: flex;
+    gap: 3rem;
+}
+
+.navegacion__enlace {
+    color: var(--gris);
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.navegacion__enlace:hover {
+    color: var(--azulClaro);
+}
+
+.hero {
+    background-color: var(--negro);
+    height: 80vh;
+}
+
+.hero__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding-bottom: 4rem;
+}
+
+.hero__texto {
+    color: var(--azulClaro);
+    text-transform: uppercase;
+}
+
+.hero__titulo {
+    color: var(--blanco);
+    margin: 0;
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.hero__titulo i {
+    color: var(--azulClaro);
+}
+
+.hero__eslogan {
+    color: var(--blanco);
+    margin-bottom: 4rem;
+    line-height: 1.5;
+    color: var(--gris);
+}
+
+.hero__imagen {
+    background-image: url("../img/macroodry-barber-8254067.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero__botones {
+    display: flex;
+    gap: 1rem;
+}
+
+.boton-reservar {
+    background-color: var(--azulClaro);
+    text-decoration: none;
+    color: var(--blanco);
+    text-transform: uppercase;
+    padding: .7rem;
+
+}
+
+.boton-servicios {
+    background-color: var(--negro);
+    text-decoration: none;
+    border: 1px solid var(--gris);
+    color: var(--gris);
+    text-transform: uppercase;
+    padding: .7rem;
+
+}
+
+.boton-reservar:hover {
+    background-color: var(--azul);
+}
+
+.boton-servicios:hover {
+    border: 1px solid var(--azulClaro);
+    color: var(--azulClaro);
+}
+
+.hero__informacion {
+    display: flex;
+    gap: 1rem;
+    margin-top: 3rem;
+}
+
+.hero__informacion p {
+    color: var(--blanco);
+    margin-bottom: 0;
+    font-size: 2rem;
+}
+
+.hero__informacion span {
+    color: var(--gris);
+    margin: 0;
+}
